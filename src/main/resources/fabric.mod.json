@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "autologin",
+  "version": "1.0.0",
+  "name": "AutoLogin bawmc",
+  "environment": "client",
+  "entrypoints": { "client": ["com.gabriel.autologin.AutoLogin"] },
+  "depends": { "fabricloader": ">=0.19.3", "minecraft": "~26.2", "java": ">=25", "fabric-api": "*" }
+}
